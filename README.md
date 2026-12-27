@@ -11,11 +11,11 @@ and takes the occasional nap.
 
 **No Claude account, no coding agent, no setup — just install it and it works.**
 
-[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-D77757?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/TwitchAva/Clawdy/releases/latest)
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-D77757?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/avaisunavailable/Clawdy/releases/latest)
 &nbsp;
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-2b2b2b?style=for-the-badge)
 &nbsp;
-[![Latest release](https://img.shields.io/github/v/release/TwitchAva/Clawdy?style=for-the-badge&color=D77757&label=latest)](https://github.com/TwitchAva/Clawdy/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/avaisunavailable/Clawdy?style=for-the-badge&color=D77757&label=latest)](https://github.com/avaisunavailable/Clawdy/releases/latest)
 
 </div>
 
@@ -150,7 +150,7 @@ When a new version is out, Clawdy tells you with a bubble and a little yellow ar
 
 ## Download
 
-1. Grab **`Clawdy-Setup-x.y.z.exe`** from the [latest release](https://github.com/TwitchAva/Clawdy/releases/latest).
+1. Grab **`Clawdy-Setup-x.y.z.exe`** from the [latest release](https://github.com/avaisunavailable/Clawdy/releases/latest).
 2. Run it. Clawdy appears on your desktop right away.
 
 That's it. Windows 10 and 11 are supported.
